@@ -2,10 +2,19 @@
 
 A quick status update of git repos on your machine
 
-`~/Project/some-repo  |   main    [1]   [1]   [4]`
+![example](example.png)
 
 _if you can't see the icons in your terminal then you probably
 need to install font awesome_
+
+## Legend
+
+Left to Right
+
+![example](example.png)
+
+`directory` `branch` `unpushed commits (pulse if all pushed)` `staged` `unstaged`
+`untracked`
 
 ## Purpose
 
@@ -34,14 +43,3 @@ run it from anywhere with-
 ```bash
 git-glance
 ```
-
-## Legend
-
-`~/Project/some-repo  |   main       [3]   [7]   [4]`
-`~/Project/some-repo  |   main  [1]  [3]   [7]   [4]`
-
-` main` - branch
-
-` ` - commits current or ` [1]` - 1 commit unpushed
-
-` [3]` - 3 staged (blue) ` [7]` - 7 unstaged (yellow) ` [4]` - 4 untracked (red)
