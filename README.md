@@ -4,6 +4,9 @@ A quick status update of git repos on your machine
 
 `~/Project/some-repo  |   main    [1]   [1]   [4]`
 
+_if you can't see the icons in your terminal then you probably
+need to install font awesome_
+
 ## Purpose
 
 I've made this for the convenience of spying any of my repos that
