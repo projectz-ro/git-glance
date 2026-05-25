@@ -31,6 +31,8 @@ type Repo struct {
 	Untracked int
 }
 
+// TODO: Flag to sort output by most to least: untracked, then unstaged, then unpushed
+ 
 func main() {
 	home = "/home"
 	home, err := os.UserHomeDir()
@@ -48,28 +50,28 @@ func main() {
 	for _, repo := range repos {
 		directoryText := padRight(strings.Replace(repo.Directory, home, "~", 1), maxDirLen)
 
-		branchText := " " + repo.Branch
+		branchText := " " + repo.Branch
 
 		unpushedColor := ANSIgreen
 		unpushedText := " "
 		if repo.Unpushed > 0 {
 			unpushedColor = ANSIred
-			unpushedText = fmt.Sprintf(" [%d]", repo.Unpushed)
+			unpushedText = fmt.Sprintf(" [%d]", repo.Unpushed)
 		}
 
 		stagedText := ""
 		if repo.Staged > 0 {
-			stagedText = fmt.Sprintf(" [%d]", repo.Staged)
+			stagedText = fmt.Sprintf(" [%d]", repo.Staged)
 		}
 
 		unstagedText := ""
 		if repo.Unstaged > 0 {
-			unstagedText = fmt.Sprintf(" [%d]", repo.Unstaged)
+			unstagedText = fmt.Sprintf(" [%d]", repo.Unstaged)
 		}
 
 		untrackedText := ""
 		if repo.Untracked > 0 {
-			untrackedText = fmt.Sprintf(" [%d]", repo.Untracked)
+			untrackedText = fmt.Sprintf(" [%d]", repo.Untracked)
 		}
 
 		fmt.Printf("%s %s %s %s %s %s\n",
